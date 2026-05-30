@@ -1,0 +1,16 @@
+{
+  "name": "poc-pdf-generation",
+  "version": "1.0.0",
+  "description": "POC: HTML-to-PDF generation using Puppeteer with CLI and HTTP server",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js --server",
+    "cli": "node index.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
